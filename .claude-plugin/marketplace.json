@@ -1,0 +1,13 @@
+{
+  "name": "decision-design",
+  "owner": {
+    "name": "SpringMT"
+  },
+  "plugins": [
+    {
+      "name": "decision-design",
+      "source": "./",
+      "description": "議論が進まないことを検知し、「決め方を決める」ことを促すスキル"
+    }
+  ]
+}
